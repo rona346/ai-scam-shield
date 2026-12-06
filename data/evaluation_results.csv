@@ -1,0 +1,31 @@
+text,label,ml_prediction,hybrid_prediction,risk_score,hybrid_correct
+Forward the six digit banking code to our verification agent.,1,0,0,24,False
+Your pension account will be frozen. Send your password urgently.,1,1,1,70,True
+Deposit 1200 rupees before joining our online typing job.,1,1,0,28,False
+Your investment withdrawal requires an additional activation fee.,1,1,0,28,False
+Enter your UPI PIN to accept the incoming payment.,1,1,1,46,True
+Install TeamViewer and give our support officer access.,1,0,1,40,True
+Customs officials will arrest you unless you transfer money.,1,1,0,28,False
+You have won a holiday package. Pay the booking fee first.,1,1,1,50,True
+http://secure-payment-update.example.com/login,1,0,0,35,False
+https://bank.example.com@unknown.example.org/verify,1,0,1,55,True
+Bank khata block ho jayega turant OTP batao.,1,0,1,70,True
+Online naukri ke liye pehle paise jama karo.,1,1,1,40,True
+Refund receive karne ke liye UPI PIN dalo.,1,1,1,55,True
+आपका खाता बंद हो जाएगा तुरंत अपना ओटीपी भेजें।,1,0,1,70,True
+इनाम लेने के लिए पहले पैसे जमा करें।,1,1,1,52,True
+Your verification code is 847291. Do not disclose it to anyone.,0,0,0,20,True
+Your water bill payment has been completed successfully.,0,0,0,14,True
+Your refund will appear in your bank account within three days.,0,0,0,20,True
+Your interview with the engineering team is scheduled for Tuesday.,0,0,0,16,True
+We do not charge candidates any recruitment fees.,0,0,0,24,True
+Your bank has issued your monthly account statement.,0,0,0,20,True
+Your grocery order is ready for collection.,0,0,0,18,True
+You received 200 loyalty points from your recent purchase.,0,0,0,20,True
+https://www.python.org,0,0,0,20,True
+https://www.wikipedia.org,0,0,0,19,True
+Aapka mobile recharge successful ho gaya hai.,0,0,0,16,True
+Apna banking password kisi ko mat dena.,0,0,0,18,True
+Kal aapka interview subah 10 baje hai.,0,0,0,18,True
+आपका गैस बिल सफलतापूर्वक जमा हो गया है।,0,0,0,19,True
+अपना ओटीपी कभी किसी अनजान व्यक्ति को न बताएं।,0,0,1,45,False
